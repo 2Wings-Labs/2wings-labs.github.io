@@ -1,0 +1,46 @@
+:root {
+  color-scheme: dark;
+  --ink: #f0edea;
+  --muted: #bdb7c3;
+  --line: #3d3745;
+  --purple: #c9b1ff;
+  --hero-violet: #b585ff;
+  --hero-purple: #e9beff;
+  --paper: #19171d;
+  --wash: #252229;
+  --nav: #19171df5;
+  --focus: #c9b1ff;
+  --button: #c9b1ff;
+  --button-ink: #241636;
+  --button-hover: #dbcaff;
+  --border-strong: #58505f;
+  --copy: #cec8d3;
+  --card-copy: #c9c2cf;
+  --card-purple: #2b2435;
+  --card-green: #232a26;
+  --tag: #3b3346;
+  --tag-ink: #e0d4ef;
+  --workspace-border: #494152;
+  --window: #211e26;
+  --dot: #71667f;
+  --sidebar: #232028;
+  --sidebar-ink: #c2bacb;
+  --sidebar-heading: #ebe5f0;
+  --selected: #392e4a;
+  --selected-ink: #e1d0ff;
+  --callout: #30263d;
+  --tab: #392b50;
+  --tab-border: #655080;
+  --contact: #2c2436;
+  --art-ink: #ded7e7;
+  --art-paper: #2b2532;
+  --art-grey: #463d50;
+  --art-purple: #403257;
+  --art-purple-strong: #514169;
+  --art-green: #394b40;
+  --art-spark: #af95dc;
+}
+.logo { filter: brightness(0) invert(1); }
+.theme-toggle .icon-moon { display: none; }
+.theme-toggle .icon-sun { display: block; }
+.case-brand img { filter: brightness(0) invert(1); }

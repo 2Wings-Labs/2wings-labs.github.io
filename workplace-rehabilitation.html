@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="An illustrative 2wingS Labs use case for AI-assisted workplace rehabilitation in Victoria, from referral intake to consultant-approved updates.">
+  <title>AI for workplace rehabilitation in Victoria | 2wingS Labs</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" id="dark-theme" href="assets/dark.css" media="(prefers-color-scheme: dark)">
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="assets/showcase.css">
+  <script src="assets/workflow.js" defer></script>
+</head>
+<body>
+  <nav class="case-nav" aria-label="Main navigation">
+    <div class="navinner">
+      <a class="case-brand" href="index.html">
+        <img src="assets/2wingS-2S-logo.png" width="30" height="30" alt="">
+        2wingS Labs
+      </a>
+      <a class="btn" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" hidden>
+        <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 15.1A8.5 8.5 0 0 1 8.9 3.5a8.5 8.5 0 1 0 11.6 11.6Z"/></svg>
+        <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <main class="wrap case-page product-page" id="top">
+    <a class="case-back" href="index.html#showcase"><span aria-hidden="true">←</span> Back to our work</a>
+    <header class="case-hero">
+      <p class="case-label">Illustrative use case · Workplace rehabilitation in Victoria</p>
+      <h1>When the certificate and the plan disagree</h1>
+      <p class="lead">In this example, a Geelong rehabilitation team receives a new certificate. Open the source records, compare the hours and review the draft.</p>
+    </header>
+
+    <section class="product-story" id="workflow" aria-labelledby="workspace-title">
+      <div class="product-shell case-desk" data-workflow>
+        <header class="product-bar">
+          <div class="desk-brand">
+            <span class="desk-mark" aria-hidden="true">CD</span>
+            <h2 class="desk-name" id="workspace-title">Case Desk</h2>
+          </div>
+          <span class="desk-team">Geelong team</span>
+          <span class="desk-tag">Demo</span>
+        </header>
+        <div class="product-body">
+          <aside class="product-rail">
+            <h3>Current case</h3>
+            <div class="rail-case"><small>RTW-014</small><strong>Return to original employer</strong></div>
+            <div class="product-steps" role="group" aria-label="Case screens" hidden>
+              <button type="button" aria-pressed="false" aria-controls="workflow-intake"><span aria-hidden="true">↓</span> Intake</button>
+              <button type="button" aria-pressed="true" aria-controls="workflow-review"><span aria-hidden="true">≡</span> Review</button>
+              <button type="button" aria-pressed="false" aria-controls="workflow-update"><span aria-hidden="true">✓</span> Update</button>
+            </div>
+            <p class="rail-access"><span aria-hidden="true">●</span> Assigned case team</p>
+          </aside>
+          <div class="product-main">
+            <div class="product-crumb">Cases <span class="crumb-divider" aria-hidden="true">/</span> <span class="desk-reference">RTW-014</span></div>
+
+            <section class="product-screen" id="workflow-review">
+              <div class="screen-heading"><h3 tabindex="-1">Check the change in shift hours</h3><span class="status status-review">Needs review</span></div>
+              <div class="review-grid">
+                <div class="document-view">
+                  <div class="document-bar"><span class="app-file" aria-hidden="true">PDF</span><strong>Source records</strong></div>
+                  <details open>
+                    <summary>Capacity certificate <small>Received 8 Dec</small></summary>
+                    <div class="document-paper">
+                      <span>Capacity certificate · Extract</span>
+                      <dl><div><dt>Case reference</dt><dd>RTW-014</dd></div><div><dt>Maximum shift length</dt><dd><mark>3 hours per shift</mark></dd></div><div><dt>Effective from</dt><dd>8 Dec 2026</dd></div></dl>
+                    </div>
+                  </details>
+                  <details>
+                    <summary>Return-to-work plan <small>Updated 1 Dec</small></summary>
+                    <div class="document-paper">
+                      <span>Return-to-work plan · Extract</span>
+                      <dl><div><dt>Case reference</dt><dd>RTW-014</dd></div><div><dt>Planned shift length</dt><dd><mark>4 hours per shift</mark></dd></div><div><dt>Duties</dt><dd>Modified duties</dd></div></dl>
+                    </div>
+                  </details>
+                </div>
+                <div class="review-brief">
+                  <h4>What changed</h4>
+                  <div class="review-diff"><div><span>Current plan</span><strong>4 hrs</strong></div><span aria-hidden="true">→</span><div><span>New limit</span><strong>3 hrs</strong></div></div>
+                  <h4>Draft case note</h4>
+                  <p>The new certificate limits shifts to three hours from 8 December. Confirm revised duties with the employer.</p>
+                  <p class="review-owner">Consultant to verify both sources</p>
+                  <button class="product-action" type="button" data-next="workflow-update" hidden>Review draft update <span aria-hidden="true">→</span></button>
+                </div>
+              </div>
+            </section>
+
+            <section class="product-screen" id="workflow-intake">
+              <div class="screen-heading"><h3 tabindex="-1">New certificate in the inbox</h3><span class="status">Matched to case</span></div>
+              <div class="inbox-item">
+                <span class="app-file" aria-hidden="true">PDF</span><div><strong>capacity-certificate.pdf</strong><small>Received 8 Dec 2026 · 9:12 am</small></div>
+                <span class="status">RTW-014</span>
+              </div>
+              <dl class="product-fields"><div><dt>Case match</dt><dd>Reference RTW-014, found in the referral email and the certificate</dd></div><div><dt>Extracted field</dt><dd>Maximum shift length · 3 hours per shift</dd></div><div><dt>Queued for</dt><dd>Assigned consultant</dd></div></dl>
+              <button class="product-action" type="button" data-next="workflow-review" hidden>Compare with current plan <span aria-hidden="true">→</span></button>
+            </section>
+
+            <section class="product-screen" id="workflow-update">
+              <div class="screen-heading"><h3 tabindex="-1">Return-to-work status update</h3><span class="status status-review" data-draft-status>Awaiting approval</span></div>
+              <div class="review-grid">
+                <div class="update-sheet">
+                  <dl class="product-fields"><div><dt>Recipient</dt><dd>WorkSafe agent</dd></div><div><dt>Draft update</dt><dd>Certificate dated 8 December records a three-hour shift limit. The current plan lists four hours.</dd></div><div><dt>Next action</dt><dd>Consultant to confirm revised duties with the employer.</dd></div></dl>
+                  <button class="product-action" type="button" data-approve hidden>Approve sample draft <span aria-hidden="true">✓</span></button>
+                  <p class="approval-message" data-approval-message role="status"></p>
+                </div>
+                <div class="activity">
+                  <h4>Case activity</h4>
+                  <ol>
+                    <li><time datetime="09:12">9:12</time><span>Certificate linked to case</span></li>
+                    <li><time datetime="09:13">9:13</time><span>Difference in shift hours flagged</span></li>
+                    <li data-approval-event hidden><time datetime="09:18">9:18</time><span>Consultant approved the sample draft</span></li>
+                  </ol>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-outcome" aria-labelledby="case-outcome-title">
+      <h2 id="case-outcome-title">What would change for the consultant</h2>
+      <div class="outcome-row outcome-heading"><span>Manual process</span><span></span><span>Proposed workspace</span></div>
+      <div class="outcome-row"><span>Find the right email and PDF</span><span aria-hidden="true">→</span><strong>Open the documents already linked to the case</strong></div>
+      <div class="outcome-row"><span>Read both records to spot a change</span><span aria-hidden="true">→</span><strong>Check the flagged field against each source</strong></div>
+      <div class="outcome-row"><span>Re-enter details into the update</span><span aria-hidden="true">→</span><strong>Review the draft and record approval in the same workspace</strong></div>
+    </section>
+
+    <section class="case-content case-notes">
+      <div>
+        <h2>Where the data would run</h2>
+        <p>On the provider’s infrastructure or in its approved cloud, with access limited to the assigned case team.</p>
+      </div>
+      <div>
+        <h2>What we’d test in a pilot</h2>
+        <p>Time from intake to sign-off, whether key details match the source and whether access is limited to the right people.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div>
+        <h2>Discuss a workflow with us</h2>
+        <p>Tell us about a document-heavy process you’d like to improve and the systems it needs to work with. Leave sensitive information out of the first email.</p>
+      </div>
+      <a class="btn" href="mailto:hello@2wingslabs.com?subject=Discuss%20a%20workflow">Email us <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/2wingS-2S-logo-white.png">
+        <img src="assets/2wingS-2S-logo.png" alt="2wingS symbol" width="38" height="38">
+      </picture>
+      <span>© 2026 2wingS Labs</span>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
